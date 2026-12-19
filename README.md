@@ -33,7 +33,7 @@ We're passionate about everything under the quantum information science umbrella
 # Get Involved
 📧 Contact & Connect
 
-🌐 Website: qcsa.vercel.app
+🌐 Website: https://qcsa-ucla.org
 
 💼 LinkedIn: Quantum Computing Student Association, UCLA
 
